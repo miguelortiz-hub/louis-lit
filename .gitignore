@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+*.sqlite
+*.sqlite-*
+node_modules/
+work/
+data/
+secrets/
+*.log
+.sites/

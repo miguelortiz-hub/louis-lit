@@ -8,7 +8,7 @@ La demo usa datos ficticios y permite buscar expedientes, filtrar fechas, consul
 
 ## Código y ejecución
 
-El código completo del servicio privado y de la demo se incluye en este repositorio. No contiene credenciales ni documentos de clientes.
+Descarga y extrae **[Louis-Lit-codigo-publico.zip](./Louis-Lit-codigo-publico.zip)** para obtener el proyecto completo con sus PDF ficticios, logo y dependencias del visor. Los archivos principales también están disponibles para revisión en las carpetas `dist/` y `backend/`. No contiene credenciales ni documentos de clientes.
 
 Con Python 3, desde la carpeta del proyecto:
 
